@@ -1,0 +1,5 @@
+outs:
+- md5: f8830c8724599ef9429a98c142fd7459
+  size: 4841587
+  hash: md5
+  path: textile_features.npz
