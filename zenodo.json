@@ -1,0 +1,20 @@
+{
+  "title": "Reproducible Benchmark Environment for Textile Material Classification from Micro-Images",
+  "description": "Повний відтворюваний пакет обчислювального експерименту класифікації текстильних матеріалів за мікрозображеннями (вміст бавовни: 30–50 %, 50–70 %, 70–100 %): код, Docker-контейнер, docker-compose з сервером MLflow, DVC-вказівник на датасет ознак і зафіксовані логи MLflow.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Загородня, Анастасія",
+      "affiliation": "Хмельницький національний університет",
+      "orcid": "0000-0000-0000-0000"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "ukr",
+  "keywords": ["reproducibility", "machine learning", "docker", "mlflow", "dvc", "open science", "textile recycling", "transfer learning"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/pi4pai/reproducible-experiment", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
